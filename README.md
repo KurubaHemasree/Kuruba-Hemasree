@@ -11,7 +11,6 @@ I enjoy learning new technologies, developing practical projects, and improving 
 - 🎓 Electronics and Communication Engineering student.
 - ⚡ Interested in Analog and Digital Electronics.
 - 🤖 Exploring workflow automation using n8n.
-- 🧠 Interested in AI-powered applications and integrations.
 - 💻 Basic theoretical knowledge of C and C++.
 - 📚 Currently learning Python programming.
 - 🚀 Passionate about building practical projects and learning emerging technologies.
