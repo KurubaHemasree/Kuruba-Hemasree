@@ -27,17 +27,13 @@ Programming Knowledge:
 - C++ – Basic Theoretical Knowledge
 - Python – Currently Learning
 
-Automation & AI:
+Automation:
 - n8n Workflow Automation
-- Google Gemini Integration
-- AI-powered Workflow Development
-- API Integrations
-- Webhooks
 
 Tools & Technologies:
-- Node.js – Basic Knowledge
+- Node.js – Basic setup
 - Visual Studio Code
-- Git and GitHub
+
 
 Application Integrations:
 - Email
@@ -52,7 +48,7 @@ Application Integrations:
 
  1. AI-Powered Workflow Automation:
 
-Technologies: n8n, Node.js, Google Gemini, APIs, Webhooks
+Technologies: n8n
 
 Developed and explored multiple automation workflows using n8n.
 
@@ -67,7 +63,7 @@ Projects included:
 7. WhatsApp AI Assistant – Automates responses to incoming WhatsApp questions.
 8. YouTube Automation – Integrates Google Drive, Submagic, and YouTube for video processing and scheduled publishing.
 
-Key Learning: Workflow design, AI integration, API connections, application integration, and automation logic.
+Key Learning: Workflow design, API connections, application integration, and automation logic.
 
 Repository: [n8n Automation Projects](https://github.com/KurubaHemasree/n8n-automation-projects)
 
