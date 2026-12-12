@@ -98,9 +98,8 @@ Repository: [Sand Battery Project](https://github.com/KurubaHemasree/sand-batter
  🤝 Connect With Me:
 
 - GitHub: [KurubaHemasree](https://github.com/KurubaHemasree)
-- LinkedIn: linkedin.com/in/kuruba-hemasree
+- LinkedIn: https://linkedin.com/in/hemasree 
 - Email: hemasreekuruba@gmail.com
 
----
 
 ⭐ *Learning continuously, building practically, and growing technically.* 🚀
