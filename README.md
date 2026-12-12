@@ -22,9 +22,9 @@ Core Electronics:
 - Digital Electronics
 
 Programming Knowledge:
-- C – Basic Theoretical Knowledge
-- C++ – Basic Theoretical Knowledge
-- Python – Currently Learning
+- C –  Fundamentals of programming
+- C++ – Fundamentals of programming
+- Python – Basic knowledge (Learning)
 
 Automation:
 - n8n Workflow Automation
