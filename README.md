@@ -32,7 +32,7 @@ Explored thermal energy storage using sand and demonstrated heat-to-electricity 
 Repository: [Sand Battery Project](https://github.com/KurubaHemasree/sand-battery-project)
 
 3. Python Programming:
-Practising Python through beginner projects such as Calculator, Electricity Bill Calculator, and Student Grading System.
+Practising Python through beginner projects such as Calculator, Electricity Bill Calculator, and Supermarket billing.
 
 Repository: [Python Programming](https://github.com/KurubaHemasree/python-programming)
 
